@@ -22,27 +22,27 @@ The author of *Two Commonwealths* is obliged to conceal his identity under a *no
 
 # **TABLE OF CONTENTS**
 
-INTRODUCTION
+[INTRODUCTION](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#introduction)
 
-CONSTITUTIONAL STRUCTURE
+[CONSTITUTIONAL STRUCTURE](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#constitutional-structure)
 
-SOVIETS
+[SOVIETS](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#soviets)
 
-FREEDOM
+[FREEDOM](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#freedom)
 
-PARTY SYSTEMS
+[PARTY SYSTEMS](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#party-systems)
 
-BUREAUCRACY
+[BUREAUCRACY](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#bureaucracy)
 
-COLLECTIVE FARMS
+[COLLECTIVE FARMS](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#collective-farms)
 
-TRADE UNIONS
+[TRADE UNIONS](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#trade-unions)
 
-PLANNING
+[PLANNING](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#planning)
 
-ACHIEVEMENTS
+[ACHIEVEMENTS](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#achievements-and-tendencies)
 
-CONCLUSION
+[CONCLUSION](https://github.com/talmudicdeer/sovietsandourselves/blob/main/book.md#conclusion)
 
 
 ## **INTRODUCTION**
